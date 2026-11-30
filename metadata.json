@@ -1,0 +1,6 @@
+{
+  "name": "BubbleNote 愛豆訊息翻譯所",
+  "description": "專為追星族打造的 Bubble / Weverse DM 韓中雙向精準翻譯與偶像訂閱天數紀錄工具，還原母語級語氣與飯圈梗。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
